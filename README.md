@@ -37,6 +37,3 @@ This folder contains various C++ programs demonstrating the concepts of Object-O
 - **Exception Handling**: Robust error handling.
 - **File Handling**: Reading and writing files.
 - **Pointers**: Memory management and dynamic allocation.
-
-## Purpose
-This folder serves as a learning resource for understanding and practicing OOPs concepts in C++. Each program is self-contained and focuses on a specific aspect of OOPs, making it easier to grasp the concepts step by step.
